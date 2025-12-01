@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#logo {
+    width: 126px;
+    height: 55px;
+    margin-left: 22px;
+}
+
+.user {
+    background-color: rgb(209 213 219);
+    border-radius: 50%;
+    width: 50px;
+    height: 40px;
+    position: relative;
+    margin-right: 12px;
+}
+
+#profile {
+    width: 21px;
+    position: absolute;
+    top: 8px;
+    left: 14px;
+    
+}
+
+.text {
+    font-size: 23px;
+    font-family: BeVietnamPro, sans-serif;
+    font-weight: 600;
+    padding-right: 24px;
+}
+
+.content {
+    display: grid;
+   justify-content: center;
+   margin-top: 125px;
+}
+.picture{
+    width: 350px;
+}
+.para{
+    font-weight: 600;
+    font-size: 24px;
+     font-family: BeVietnamPro, sans-serif;
+     padding-left: 59px;
+}

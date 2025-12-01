@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/501cbd82d4.js" crossorigin="anonymous"></script>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" id="navbar">
+        <div class="container-fluid" id="container">
+            <a class="navbar-brand" href=""><img src="images/ticket-logo.webp" alt="" id="logo"></a>
+            <div class="nav-left">
+                <i class="fa-solid fa-location-dot" style="color: #5827ec;" id="location-icon"></i>
+                <span class="text">Perintalmanna</span>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav" id="nav-middle">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    <a class="nav-link" href="#" id="movies">Movies</a>
+                    <a class="nav-link" href="#" id="theatre-info">Theatre</a>
+                    <a class="nav-link" href="order.html">Orders</a>
+                </div>
+            </div>
+            <div class="nav-right">
+                <form class="d-flex" role="search">
+                    <i class="fa-solid fa-magnifying-glass" style="color: #6032ec;" id="search-icon"></i>
+                    <input class="form-control me-2" type="search" placeholder="Search for movies,cinemas and more..."
+                        aria-label="Search" id="input" />
+            </div>
+            <div class="user">
+                <img src="images/person.svg" alt="" id="profile">
+            </div>
+            </form>
+        </div>
+    </nav>
+    <!-- <div id="box">
+        <div class="text-style">
+            <h2 style="font-size: 24px;"><b>Now Playing</b></h2>
+        </div>
+        <div class="m0vies-part">
+            <div class="card-sections">
+                <div class="card-info">
+                    <img src="images/kantha.jpg" alt="">
+                    <div class="card-style">
+                        <h3 style="font-size: 18px;">Kantha</h3>
+                        <p style="font-size: 16px;">UA13+,Tamil</p>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <img src="images/diesirae.jpg" alt="">
+                    <div class="card-style">
+                        <h3 style="font-size: 18px;">Dies Irae</h3>
+                        <p style="font-size: 16px;">A,Horror</p>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <img src="images/pic-3.jpg" alt="">
+                    <div class="card-style">
+                        <h3 style="font-size: 18px;">Nellikkampoyil Night Riders</h3>
+                        <p style="font-size: 16px;">UA16+,Malayalam</p>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <img src="images/kamukan.jpg" alt="">
+                    <div class="card-style">
+                        <h3 style="font-size: 18px;">Athi Bheekara Kamukan</h3>
+                        <p style="font-size: 16px;">U,Comedy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+    <div id="carouselExampleIndicators" class="carousel slide" id="carosal-main">
+        <div class="carousel-indicators" id="indicator">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" id="carosal-one">
+                <div class="carosal-text">
+                    <div class="info">
+                        <h2><b>Dies Irae</b></h2>
+                        <span style="font-size: 25px;"><b>A | Horror,Thriller</b></span>
+                        <div class="button-info">
+                            <button>Book Now</button>
+                        </div>
+                    </div>
+                    <div class="carosal-card">
+                        <div class="card" style="width: 18rem;">
+                            <img src="images/diesirae.jpg" class="card-img-top" alt="..." id="cardss">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" id="carosal-two">
+                <div class="carosal-text">
+                    <div class="info">
+                        <h2><b>Kantha</b></h2>
+                        <span style="font-size: 25px;"><b>UA13+ | Drama, Period +2 more</b></span>
+                        <div class="button-info">
+                            <button>Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="carosal-card">
+                        <div class="card" style="width: 18rem;">
+                            <img src="images/kantha.jpg" class="card-img-top" alt="..." id="cardss">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item" id="carosal-three">
+                <div class="carosal-text-one">
+                    <div class="info">
+                        <h2 class="third-head"><b>Athi Bheekara Kaamukan</b></h2>
+                        <span style="font-size: 23px;" class="third-span"><b>U | Comedy, Family +1 more</b></span>
+                        <div class="button-info-one">
+                            <button>Book Now</button>
+                        </div>
+                    </div>
+                    <div class="carosal-card-one">
+                        <div class="card" style="width: 18rem;">
+                            <img src="images/kamukan.jpg" class="card-img-top" alt="..." id="cardss">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true" id="prev-icon"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true" id="prev-icon"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <div class="section">
+        <span class="cinema">Now Showing in Perintalmanna</span>
+        <div class="btn-list">
+            <div class="list">
+                <button class="btn-filter">
+                    <div><i class="fa-solid fa-sliders" style="font-size: 12px;"></i></div>
+                    <div><span style="font-size: 14px;">Filter</span></div>
+                    <div><i class="fa-solid fa-angle-down" style="font-size: 12px;"></i></div>
+                </button>
+                <button>
+                    <div class="btn-filter">
+                        <span style="font-size: 14px;">Top selling</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter">
+                        <span style="font-size: 14px;">Malayalam</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter">
+                        <span style="font-size: 14px;">Tamil</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter">
+                        <span style="font-size: 14px;">Thriller</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter">
+                        <span style="font-size: 14px;">Comedy</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="card-content">
+        <div class="card" style="width: 20rem;" id="cards">
+            <div class="newrelease">
+                <button>New Release</button>
+            </div>
+            <a href="kantha.html"><img src="images/kanthaa.jpg" class="card-img-top" alt="..."></a>
+            <div class="card-body">
+                <h5 class="card-title">Kaantha</h5>
+                <span style="font-size: 14px;">UA13+ • Tamil</span>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+            </div>
+        </div>
+        <div class="card" style="width: 20rem;" id="cards">
+            <a href="budha.html"><img src="images/budha.jpg" class="card-img-top" alt="..."></a>
+            <div class="card-body">
+                <h5 class="card-title">Vilaayath Budha</h5>
+                <span style="font-size: 14px;">UA16+ • Malayalam</span>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+            </div>
+        </div>
+        <div class="card" style="width: 20rem;" id="cards">
+            <img src="images/pic-3.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Nellikkampoyil Night Riders</h5>
+                <span style="font-size: 14px;">UA16+ • Malayalam</span>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+            </div>
+        </div>
+        <div class="card" style="width: 20rem;" id="cards">
+            <img src="images/predator.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Predator: Badlands</h5>
+                <span style="font-size: 14px;">UA16+ • English</span>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+            </div>
+        </div>
+        <div class="card" style="width: 20rem;" id="cards">
+            <img src="images/neram.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Ithiri Neram</h5>
+                <span style="font-size: 14px;">UA16+ • Malayalam</span>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+            </div>
+        </div>
+        <div class="card" style="width: 20rem;" id="cards">
+            <div class="newrelease">
+                <button>New Release</button>
+            </div>
+            <img src="images/nidhi.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Nidhiyum Bhoothavum</h5>
+                <span style="font-size: 14px;">UA7+ • Malayalam</span>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+            </div>
+        </div>
+        <div class="card" style="width: 20rem;" id="cards">
+            <div class="newrelease">
+                <button>New Release</button>
+            </div>
+            <img src="images/kamukan.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Athi Bheekara Kaamukan</h5>
+                <span style="font-size: 14px;">U • Malayalam</span>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+            </div>
+        </div>
+        <div class="card" style="width: 20rem;" id="cards">
+            <img src="images/pic5.jpg" class="card-img-top" alt="...">
+            <div class="card-body" id="card-text">
+                <h5 class="card-title">Innocent</h5>
+                <span style="font-size: 14px;">U • Malayalam</span>
+                <!-- <a href="#" class="btn btn-primary">Go somewhere</a> -->
+            </div>
+        </div>
+    </div>
+
+    <!-- <div class="upcoming"> -->
+    <div class="header">
+        <div class="header-info">
+            <h3><span>Upcoming Movies</span></h3>
+        </div>
+        <div class="header-link">
+            <a href="">View All</a>
+        </div>
+    </div>
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="carosal-scroll">
+                    <div class="card" style="width: 19rem; height:auto" id="cardss">
+                        <img src="images/upmpvies.jpg" class="card-img-top" alt="...">
+                        <div class="release">
+                            <div>
+                                <span>Release Date</span>
+                            </div>
+                            <div>
+                                <span>21 Nov 25</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">120 Bahadur</h5>
+                            <span class="card-text">Hindi</span>
+                            <!-- <a href="#" class="btn btn-primary">Release</a> -->
+                        </div>
+                    </div>
+                    <div class="card" style="width: 19rem; height:auto" id="cardss">
+                        <img src="images/upmovies-2.jpg" class="card-img-top" alt="...">
+                        <div class="release">
+                            <div>
+                                <span>Release Date</span>
+                            </div>
+                            <div>
+                                <span>21 Nov 25</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">12A Railway Colony</h5>
+                            <span class="card-text">Telugu</span>
+                            <!-- <a href="#" class="btn btn-primary">Release</a> -->
+                        </div>
+                    </div>
+                    <div class="card" style="width: 19rem; height:auto" id="cardss">
+                        <img src="images/upmovies-3.jpg" class="card-img-top" alt="...">
+                        <div class="release">
+                            <div>
+                                <span>Release Date</span>
+                            </div>
+                            <div>
+                                <span>21 Nov 25</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Asambhav</h5>
+                            <span class="card-text">Marathi</span>
+                            <!-- <a href="#" class="btn btn-primary">Release</a> -->
+                        </div>
+                    </div>
+                    <div class="card" style="width: 19rem; height:auto" id="cardss">
+                        <img src="images/upmovies-4.jpg" class="card-img-top" alt="...">
+                        <div class="release">
+                            <div>
+                                <span>Release Date</span>
+                            </div>
+                            <div>
+                                <span>21 Nov 25</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Bank of Bhagyalakshmi</h5>
+                            <span class="card-text">Kannada</span>
+                            <!-- <a href="#" class="btn btn-primary">Release</a> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="carosalsroll-one">
+                    <div class="card" style="width: 19rem; height:auto" id="cardss-one">
+                        <img src="images/upmovies-5.jpg" class="card-img-top" alt="...">
+                        <div class="release-one">
+                            <div>
+                                <span>Release Date</span>
+                            </div>
+                            <div>
+                                <span>21 Nov 25</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Deep Fridge</h5>
+                            <span class="card-text">Bengali</span>
+                            <!-- <a href="#" class="btn btn-primary">Release</a> -->
+                        </div>
+                    </div>
+                    <div class="card" style="width: 19rem; height:auto" id="cardss-one">
+                        <img src="images/upmovies-6.jpg" class="card-img-top" alt="...">
+                        <div class="release-one">
+                            <div>
+                                <span>Release Date</span>
+                            </div>
+                            <div>
+                                <span>21 Nov 25</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Deri Hoye Geche</h5>
+                            <span class="card-text">Bengali</span>
+                            <!-- <a href="#" class="btn btn-primary">Release</a> -->
+                        </div>
+                    </div>
+                    <div class="card" style="width: 19rem; height:auto" id="cardss-one">
+                        <img src="images/upmovies-7.jpg" class="card-img-top" alt="...">
+                        <div class="release-one">
+                            <div>
+                                <span>Release Date</span>
+                            </div>
+                            <div>
+                                <span>21 Nov 25</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Dheeram</h5>
+                            <span class="card-text">Malayalam</span>
+                            <!-- <a href="#" class="btn btn-primary">Release</a> -->
+                        </div>
+                    </div>
+                    <div class="card" style="width: 19rem; height:auto" id="cardss-one">
+                        <img src="images/upmovies-8.jpg" class="card-img-top" alt="...">
+                        <div class="release-one">
+                            <div>
+                                <span>Release Date</span>
+                            </div>
+                            <div>
+                                <span>21 Nov 25</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Dual</h5>
+                            <span class="card-text">Telugu</span>
+                            <!-- <a href="#" class="btn btn-primary">Release</a> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"
+                style="background-color: rgb(151, 148, 148);border-radius: 60%;"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"
+                style="background-color: rgb(151, 148, 148);border-radius: 60%;"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- </div> -->
+    <div class="section">
+        <span class="cinema">Explore Latest Movies in Perintalmanna by Language</span>
+        <div class="btn-list">
+            <div class="listt">
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Hindi Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">English Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Telugu Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Tamil Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Kannada Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Bengali Movies</span>
+                    </div>
+                </button> <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Bhojpuri Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Malayalam Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Odia Movies</span>
+                    </div>
+                </button>
+                <!-- <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Marathi Movies</span>
+                    </div>
+                </button> -->
+
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <span class="cinema">Explore Latest Movies in Perintalmanna by Genre</span>
+        <div class="btn-list">
+            <div class="listt">
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Comedy Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Action Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Drama Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Romance Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Horror Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Thriller Movies</span>
+                    </div>
+                </button> <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Crime Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Mystery Movies</span>
+                    </div>
+                </button>
+                <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Biography Movies</span>
+                    </div>
+                </button>
+                <!-- <button>
+                    <div class="btn-filter-one">
+                        <span style="font-size: 14px;">Marathi Movies</span>
+                    </div>
+                </button> -->
+
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer">
+            <div class="footer-top">
+                <div class="download">
+                    <h3>Download App</h3>
+                    <div class="download-icon">
+                        <a href=""><img src="images/google-play.svg" alt="playstore"></a>
+                        <a href=""><img src="images/app-store.svg" alt="appstore"></a>
+                    </div>
+                </div>
+                <div class="info-icon">
+                    <div class="iconss">
+                        <a href=""><img src="images/call.png" alt="Call"></a>
+                        <div class="iconss-text"><span>Customer Care</span></div>
+                    </div>
+                    <div class="iconss">
+                        <a href=""><img src="images/faq.png" alt="Faq"></a>
+                        <div class="iconss-text"><span>FAQ</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-section">
+                <div class="footer-links-one">
+                    <div class="head">Browse All</div>
+                    <ul>
+                        <li><a href="">Now Showing</a></li>
+                        <li><a href="">Coming Soon</a></li>
+                        <li><a href="">Movies</a></li>
+                        <li><a href="">Theatres</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-two">
+                    <div class="head">Links</div>
+                    <ul>
+                        <li><a href="">Register</a></li>
+                        <li><a href="">Login</a></li>
+                        <li><a href="">Order</a></li>
+                        <li><a href="">Help</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-three">
+                    <div class="head">Theatres</div>
+                    <ul>
+                        <li><a href="">Sakthi Cinemas - Thiruvannamalai</a></li>
+                        <li><a href="">Sakthi Cinemas - Gudiyatham</a></li>
+                        <li><a href="">Sree Shivaji Sree Vijay Cinemas</a></li>
+                        <li><a href="">Chembakassery Cinemas - Irinjalakuda</a></li>
+                        <li><a href="">VAB Theatre - Cheyyar</a></li>
+                        <li><a href="">Devi Chembakassery Cinemas - Cherpulassery</a></li>
+                        <li><a href="">Chembakassery Rimi Cinemas - <br>Melattur</a></li>
+                        <li><a href="">City Chembakassery Cinemas - Kodakara</a></li>
+                        <li><a href="">Vettri Meenakshi - Tindivanam</a></li>
+                        <li><a href="">Chembakassery Vettukattil Cinema - Muvattupuzha</a></li>
+                        <li><a href="">Okaz Chembakassery - Mannarkkad</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-four">
+                    <div class="head">Enquiry</div>
+                    <ul>
+                        <li><a href="">Support Service <br>(24x7)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-five">
+                    <div class="head">Discover More Fun</div>
+                    <ul>
+                        <li><a href="">Movie Ticket Booking</a></li>
+                        <li><a href="">Event Tickets</a></li>
+                        <li><a href="">Things to do</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-section-low">
+                <div class="section-one">
+                    <a href="">Mobie Tickets</a>
+                    <div class="arrow">
+                        <i class="bi bi-chevron-right"></i>
+                    </div>
+                    <span>Perintalmanna</span>
+                </div>
+                <h3 class="head-two">Latest Movies to Book in Perintalmanna</h3>
+                <p style=" margin-left: 11rem;">
+                    <a href="">Kaantha</a> |
+                    <a href="">Dies Irae</a> |
+                    <a href="">Nellikkampoyil Night Riders</a> |
+                    <a href="">Athi Bheekara Kaamukan</a> |
+                    <a href="">Predator: Badlands</a>
+                </p>
+                <h3 class="head-two">Perinthalmanna – Online Movie Ticket Booking</h3>
+                <p class="para-info">Now don’t miss out on any movie whether it is Hollywood, Bollywood or any regional
+                    movies. Book movie tickets for your favourite movies from your home, office or while travelling.
+                    Just go to <br> ticketnew.com and partake the pleasure of effortless online movie tickets booking in
+                    Perinthalmanna.Don’t let the long queues and endless wait time ruin your movie-going experience.
+                </p>
+
+                <h3 class="head-two">Movie Timings and Shows in Perintalmanna</h3>
+                <p class="para-info">So get set to experience a flawless and quick movie ticket booking platform which
+                    lets you choose from a number of multiplex theatres and a list of latest movies. What’s more? You
+                    can also find all <br> the upcoming movies and book your tickets for them so that you don’t miss out
+                    to see your favourite stars in action. Sounds like a dream? So book your movie tickets in all the
+                    theatres nearby <br>in Perinthalmanna. With a safe payment system, you have the ease of booking
+                    movie tickets from anywhere and anytime. </p>
+
+                <div class="select-info">
+                    <h3 class="head-two">Quick Links</h3>
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item" id="accord">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne"
+                                    id="accord-btn">
+                                    Book Movie Tickets in any City with Ticketnew
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body" id="accord-bd">
+                                    <a href="">Delhi NCR Movie Ticket Booking</a>
+                                    <a href="">Bengaluru Movie Ticket Booking</a>
+                                    <a href="">Chennai Movie Ticket Booking</a>
+                                    <a href="">Gurgaon Movie Ticket Booking</a>
+                                    <a href="">Jaipur Movie Ticket Booking</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item" id="accord">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo"
+                                    id="accord-btn">
+                                    Upcoming Movies
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <div class="accordion-item" id="accord-one">
+                                        <h2 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                                                aria-expanded="false" aria-controls="collapseTwo" id="accord-btn">
+                                                Language-Wise
+                                            </button>
+                                        </h2>
+                                        <div id="collapseTwo" class="accordion-collapse collapse"
+                                            data-bs-parent="#accordionExample">
+                                            <div class="accordion-body" id="accord-bd-one">
+                                                <a href="">Hindi Movies</a>
+                                                <a href="">English Movies</a>
+                                                <a href="">Telugu Movies</a>
+                                                <a href="">Marathi Movies</a>
+                                                <a href="">Tamil Movies</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item" id="accord-one">
+                                        <h2 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                                                aria-expanded="false" aria-controls="collapseTwo" id="accord-btn">
+                                                Genre-Wise
+                                            </button>
+                                        </h2>
+                                        <div id="collapseTwo" class="accordion-collapse collapse"
+                                            data-bs-parent="#accordionExample">
+                                            <div class="accordion-body" id="accord-bd-one">
+                                                <a href="">Comedy Movies</a>
+                                                <a href="">Horror Movies</a>
+                                                <a href="">Animation Movies</a>
+                                                <a href="">Drama Movies</a>
+                                                <a href="">Fantasy Movies</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item" id="accord">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree"
+                                    id="accord-btn">
+                                    Cinema Halls & Theatres in Top Cities
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body" id="accord-bd">
+                                    <a href="">Delhi NCR</a>
+                                    <a href="">Bengaluru</a>
+                                    <a href="">Chennai</a>
+                                    <a href="">Gurgaon</a>
+                                    <a href="">Jaipur</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="icons">
+                    <a href=""><i class="fa-brands fa-facebook-f" style="color: #7d8187;"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter" style="color: #7d8187;"></i></a>
+                </div>
+                <div class="bottom-copyright">
+                    <p> Copyright © 2025 Orbgen Technologies Pvt. Ltd. All rights reserved
+                        <span> • </span>
+                        <a href="">Terms of Use</a>
+                        <span> • </span>
+                        <a href="">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
